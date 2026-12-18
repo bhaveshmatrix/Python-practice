@@ -1,0 +1,5 @@
+Python is easy to learn.
+It has numerous libraries.
+File handling is one of its features.
+Python supports multiple modes of file handling.
+This file was last modified by adding this sentence.
